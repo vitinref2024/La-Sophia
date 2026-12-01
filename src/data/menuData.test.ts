@@ -28,14 +28,20 @@ test("M&M's and Sensação sweet esfihas exist with price 15.00", () => {
   assert.equal(memsEsfiha.category, 'esfihas-doces');
   assert.equal(memsEsfiha.isEsfiha, true);
   assert.equal(memsEsfiha.price, 15.0);
-  assert.equal(memsEsfiha.image, '/assets/aistudio/download_a7cf62ea.jpg');
+  assert.equal(
+    memsEsfiha.image,
+    '/assets/aistudio/WhatsApp_Image_2026-12-01_at_14.56.02__1__5f9eba11.jpeg'
+  );
 
   const sensacaoEsfiha = MENU_PRODUCTS.find((p) => p.id === 'esfiha-doce-sensacao');
   assert.ok(sensacaoEsfiha, 'esfiha-doce-sensacao should exist');
   assert.equal(sensacaoEsfiha.category, 'esfihas-doces');
   assert.equal(sensacaoEsfiha.isEsfiha, true);
   assert.equal(sensacaoEsfiha.price, 15.0);
-  assert.equal(sensacaoEsfiha.image, '/assets/aistudio/download__1__0ddf68ad.jpg');
+  assert.equal(
+    sensacaoEsfiha.image,
+    '/assets/aistudio/WhatsApp_Image_2026-12-01_at_14.56.02_7fd9f635.jpeg'
+  );
 });
 
 test('multi-flavor calculation uses highest flavor price for both sizes', () => {
