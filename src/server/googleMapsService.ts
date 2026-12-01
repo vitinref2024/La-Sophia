@@ -68,18 +68,17 @@ export function formatDistanceKmBR(km: number): string {
 // Obter a chave da API do Google Maps de forma segura no ambiente
 export function getGoogleMapsApiKey(): string {
   const candidates = [
-    process.env.VITE_GOOGLE_MAPS_API_KEY,
     process.env.GOOGLE_MAPS_API_KEY,
-    'AIzaSyDmahRmG6Lq1Lq88dODmPg49Vu0gmwdbGo',
+    process.env.VITE_GOOGLE_MAPS_API_KEY,
   ];
 
   for (const c of candidates) {
-    if (typeof c === 'string' && c.trim().startsWith('AIza')) {
+    if (typeof c === 'string' && c.trim().length > 0) {
       return c.trim();
     }
   }
 
-  return 'AIzaSyDmahRmG6Lq1Lq88dODmPg49Vu0gmwdbGo';
+  return '';
 }
 
 /**
